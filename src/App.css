@@ -1,38 +1,207 @@
-.App {
-  text-align: center;
+.container {
+  height: 300px;
+  width: 300px;
+  margin-left: 41%;
+  margin-top: 200px;
+  padding: 20px;
+  margin-top: -510px;
+  z-index: 1;
+  border: 2px solid white;
+}
+input{
+  color: #ddd;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+#userName {
+  height: 40px;
+  width: 270px;
+  margin-left: 12px;
+  margin-top: 20px;
+  border-radius: 5px;
+  border: none; 
+  background: transparent;
+  border-bottom: 1px solid white;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+#password {
+  height: 40px;
+  width: 270px;
+  margin-left: 12px;
+  margin-top: 10px;
+  border-radius: 5px;
+  background: transparent;
+  border: none; 
+  border-bottom: 1px solid white;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+.container button {
+  height: 40px;
+  width: 270px;
+  margin-left: 12px;
+  margin-top: 50px;
+  border-radius: 5px;
+  background: transparent;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.container button:hover {
+  transform: scale(0.95); 
+  background: black;
+  color: white;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+.background {
+  position: relative;
+  background-size: 75%;
+}
+.nav-bar ul li {
+  list-style: none;
+
+}
+.nav{
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.nav-bar{
+  height: 729px ;
+  width: 200px;
+  background: rgb(35, 193, 251);
+  position: fixed;
+  margin-left: -1338px;
+  margin-top: -20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.canvas{
+  position: relative;
+  height: 500px;
+  width: 600px;
+  margin-left: 250px ;
+  margin-top: 80px;
+  
+}
+.dashboard-container{
+  display: grid;
+  grid-template-columns: auto auto ;
+
+}
+.table-container {
+  display: grid;
+  grid-template-columns: auto auto auto;
+
+}
+.dashboard-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  margin-left: 20px;
+}
+.formater-container{
+  height: 500px;
+  width: 600px;
+  margin-left: 280px;
+  position: relative;
+  margin-top: 60px;
+  padding: 20px;
+}
+.apex-chart{
+  height: 300px;
+  width: 700px;
+  margin-left: 250px;
+  position: relative;
+  padding: 20px;
+
+}
+
+
+
+.nav-bar h1 {
+  margin: 0;
+}
+
+.content {
+  width: 100%;
+  max-width: 1200px;
+  margin-top: 20px;
+}
+
+.canvas {
+  margin-bottom: 20px;
+  margin-left: 250px;
+}
+.table-container{
+  margin-left: -150px;
+  padding: 20px;
+  margin-top: -50px;
+  margin-bottom: 50px;
+}
+
+.table-container h3 {
+  margin-top: 20px;
+}
+
+.table-container table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.table-container th, .table-container td {
+  border: 1px solid #ddd;
+  padding: 8px;
+}
+
+.table-container th {
+  background-color: #f2f2f2;
+}
+.user-detail{
+  position: relative;
+  margin-top: -610px;
+  margin-left: 250px;
+}
+@media screen and (max-width:600px){
+
+  .nav-bar{
+    height: 729px ;
+    width: 125px;
+    background: rgb(35, 193, 251);
+    position: fixed;
+    margin-left: -379px;
+    margin-top: -20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
   }
-  to {
-    transform: rotate(360deg);
+  .canvas{
+    position: relative;
+    height: 600px;
+    width: 500px;
+    margin-left: 250px ;
+    margin-top: 80px;
+    
   }
+  .user-detail{
+    scale: 90%;
+    margin-top: -700px;
+    position: fixed;
+    background: skyblue;
+  }
+  .nav-bar ul li {
+    margin-top: 100px;
+    margin-left: -20px;
+
+    
+  }
+  .background {
+    position: relative;
+    width: 200px ;
+  }
+  
+
+
+
+
+
+
+
 }

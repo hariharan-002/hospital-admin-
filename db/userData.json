@@ -1,0 +1,345 @@
+{
+  "users": [
+    {
+      "name": "Hariharan",
+      "email": "hariharan@example.com",
+      "password": "hari@123",
+      "age": 30,
+      "location": "New York",
+      "averageHeartRate": 76,
+      "averageBloodPressure": "120/80",
+      "weeklyData": {
+        "heartRate": {
+          "Monday": 72,
+          "Tuesday": 75,
+          "Wednesday": 78,
+          "Thursday": 77,
+          "Friday": 76
+        },
+        "bloodPressure": {
+          "Monday": 120,
+          "Tuesday": 122,
+          "Wednesday": 121,
+          "Thursday": 119,
+          "Friday": 118
+        },
+        "stepsCount": {
+          "Monday": 8000,
+          "Tuesday": 9000,
+          "Wednesday": 8500,
+          "Thursday": 9500,
+          "Friday": 10000
+        },
+        "sleepHours": {
+          "Monday": 7,
+          "Tuesday": 6.5,
+          "Wednesday": 7.5,
+          "Thursday": 7,
+          "Friday": 6
+        }
+      },
+      "widgets": [
+        {
+          "title": "Weekly Heart Rate",
+          "type": "chart",
+          "data": {
+            "labels": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+            "datasets": [
+              {
+                "label": "Heart Rate",
+                "data": [72, 75, 78, 77, 76],
+                "backgroundColor": "rgba(75,192,192,0.4)",
+                "borderColor": "rgba(75,192,192,1)",
+                "borderWidth": 1
+              }
+            ]
+          }
+        },
+        {
+          "title": "Weekly Steps",
+          "type": "table",
+          "data": [
+            { "id": 1, "name": "Monday", "email": "8000 steps" },
+            { "id": 2, "name": "Tuesday", "email": "9000 steps" },
+            { "id": 3, "name": "Wednesday", "email": "8500 steps" },
+            { "id": 4, "name": "Thursday", "email": "9500 steps" },
+            { "id": 5, "name": "Friday", "email": "10000 steps" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Siva",
+      "email": "siva@example.com",
+      "password": "siva@123",
+      "age": 35,
+      "location": "Los Angeles",
+      "averageHeartRate": 70,
+      "averageBloodPressure": "115/75",
+      "weeklyData": {
+        "heartRate": {
+          "Monday": 65,
+          "Tuesday": 67,
+          "Wednesday": 70,
+          "Thursday": 72,
+          "Friday": 68
+        },
+        "bloodPressure": {
+          "Monday": 110,
+          "Tuesday": 115,
+          "Wednesday": 112,
+          "Thursday": 114,
+          "Friday": 113
+        },
+        "stepsCount": {
+          "Monday": 7500,
+          "Tuesday": 8200,
+          "Wednesday": 7800,
+          "Thursday": 9000,
+          "Friday": 8500
+        },
+        "sleepHours": {
+          "Monday": 6,
+          "Tuesday": 6.5,
+          "Wednesday": 7,
+          "Thursday": 6.5,
+          "Friday": 7
+        }
+      },
+      "widgets": [
+        {
+          "title": "Weekly Heart Rate",
+          "type": "chart",
+          "data": {
+            "labels": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+            "datasets": [
+              {
+                "label": "Heart Rate",
+                "data": [65, 67, 70, 72, 68],
+                "backgroundColor": "rgba(75,192,192,0.4)",
+                "borderColor": "rgba(75,192,192,1)",
+                "borderWidth": 1
+              }
+            ]
+          }
+        },
+        {
+          "title": "Weekly Steps",
+          "type": "table",
+          "data": [
+            { "id": 1, "name": "Monday", "email": "7500 steps" },
+            { "id": 2, "name": "Tuesday", "email": "8200 steps" },
+            { "id": 3, "name": "Wednesday", "email": "7800 steps" },
+            { "id": 4, "name": "Thursday", "email": "9000 steps" },
+            { "id": 5, "name": "Friday", "email": "8500 steps" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Anbu",
+      "email": "anbu@example.com",
+      "password": "anbu@123",
+      "age": 28,
+      "location": "Chicago",
+      "averageHeartRate": 79,
+      "averageBloodPressure": "118/76",
+      "weeklyData": {
+        "heartRate": {
+          "Monday": 80,
+          "Tuesday": 82,
+          "Wednesday": 84,
+          "Thursday": 81,
+          "Friday": 79
+        },
+        "bloodPressure": {
+          "Monday": 118,
+          "Tuesday": 116,
+          "Wednesday": 120,
+          "Thursday": 117,
+          "Friday": 115
+        },
+        "stepsCount": {
+          "Monday": 7000,
+          "Tuesday": 7500,
+          "Wednesday": 7700,
+          "Thursday": 8000,
+          "Friday": 8200
+        },
+        "sleepHours": {
+          "Monday": 7,
+          "Tuesday": 7.5,
+          "Wednesday": 7,
+          "Thursday": 6.5,
+          "Friday": 7
+        }
+      },
+      "widgets": [
+        {
+          "title": "Weekly Heart Rate",
+          "type": "chart",
+          "data": {
+            "labels": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+            "datasets": [
+              {
+                "label": "Heart Rate",
+                "data": [80, 82, 84, 81, 79],
+                "backgroundColor": "rgba(75,192,192,0.4)",
+                "borderColor": "rgba(75,192,192,1)",
+                "borderWidth": 1
+              }
+            ]
+          }
+        },
+        {
+          "title": "Weekly Steps",
+          "type": "table",
+          "data": [
+            { "id": 1, "name": "Monday", "email": "7000 steps" },
+            { "id": 2, "name": "Tuesday", "email": "7500 steps" },
+            { "id": 3, "name": "Wednesday", "email": "7700 steps" },
+            { "id": 4, "name": "Thursday", "email": "8000 steps" },
+            { "id": 5, "name": "Friday", "email": "8200 steps" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Selva",
+      "email": "selva@example.com",
+      "password": "Selva@123",
+      "age": 32,
+      "location": "Houston",
+      "averageHeartRate": 69,
+      "averageBloodPressure": "122/74",
+      "weeklyData": {
+        "heartRate": {
+          "Monday": 68,
+          "Tuesday": 70,
+          "Wednesday": 72,
+          "Thursday": 71,
+          "Friday": 69
+        },
+        "bloodPressure": {
+          "Monday": 122,
+          "Tuesday": 124,
+          "Wednesday": 120,
+          "Thursday": 123,
+          "Friday": 121
+        },
+        "stepsCount": {
+          "Monday": 8500,
+          "Tuesday": 8800,
+          "Wednesday": 8200,
+          "Thursday": 9000,
+          "Friday": 9200
+        },
+        "sleepHours": {
+          "Monday": 6.5,
+          "Tuesday": 7,
+          "Wednesday": 6.5,
+          "Thursday": 7,
+          "Friday": 7.5
+        }
+      },
+      "widgets": [
+        {
+          "title": "Weekly Heart Rate",
+          "type": "chart",
+          "data": {
+            "labels": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+            "datasets": [
+              {
+                "label": "Heart Rate",
+                "data": [68, 70, 72, 71, 69],
+                "backgroundColor": "rgba(75,192,192,0.4)",
+                "borderColor": "rgba(75,192,192,1)",
+                "borderWidth": 1
+              }
+            ]
+          }
+        },
+        {
+          "title": "Weekly Steps",
+          "type": "table",
+          "data": [
+            { "id": 1, "name": "Monday", "email": "8500 steps" },
+            { "id": 2, "name": "Tuesday", "email": "8800 steps" },
+            { "id": 3, "name": "Wednesday", "email": "8200 steps" },
+            { "id": 4, "name": "Thursday", "email": "9000 steps" },
+            { "id": 5, "name": "Friday", "email": "9200 steps" }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Naveen",
+      "email": "naveen@example.com",
+      "password": "Naveen@123",
+      "age": 34,
+      "location": "San Francisco",
+      "averageHeartRate": 73,
+      "averageBloodPressure": "125/123",
+      "weeklyData": {
+        "heartRate": {
+          "Monday": 74,
+          "Tuesday": 76,
+          "Wednesday": 78,
+          "Thursday": 75,
+          "Friday": 73
+        },
+        "bloodPressure": {
+          "Monday": 125,
+          "Tuesday": 126,
+          "Wednesday": 124,
+          "Thursday": 123,
+          "Friday": 125
+        },
+        "stepsCount": {
+          "Monday": 7800,
+          "Tuesday": 8000,
+          "Wednesday": 7900,
+          "Thursday": 8300,
+          "Friday": 8700
+        },
+        "sleepHours": {
+          "Monday": 7,
+          "Tuesday": 6.5,
+          "Wednesday": 7,
+          "Thursday": 7,
+          "Friday": 7.5
+        }
+      },
+      "widgets": [
+        {
+          "title": "Weekly Heart Rate",
+          "type": "chart",
+          "data": {
+            "labels": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+            "datasets": [
+              {
+                "label": "Heart Rate",
+                "data": [74, 76, 78, 75, 73],
+                "backgroundColor": "rgba(75,192,192,0.4)",
+                "borderColor": "rgba(75,192,192,1)",
+                "borderWidth": 1
+              }
+            ]
+          }
+        },
+        {
+          "title": "Weekly Steps",
+          "type": "table",
+          "data": [
+            { "id": 1, "name": "Monday", "email": "7800 steps" },
+            { "id": 2, "name": "Tuesday", "email": "8000 steps" },
+            { "id": 3, "name": "Wednesday", "email": "7900 steps" },
+            { "id": 4, "name": "Thursday", "email": "8300 steps" },
+            { "id": 5, "name": "Friday", "email": "8700 steps" }
+          ]
+        }
+      ]
+    }
+    
+  ]
+}
